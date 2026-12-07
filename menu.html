@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Menu Card | De'Flora Café</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/deflora-crest.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/deflora-crest.svg" alt="De'Flora Café Crest" class="brand-crest" />
+        <div class="brand-text-wrap">
+          <span class="brand-name">De’Flora</span>
+          <span class="brand-sub">— CAFÉ —</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">Our Story</a></li>
+          <li><a href="menu.html" class="active">Full Menu Card</a></li>
+          <li><a href="index.html#gallery">Vibes &amp; Gallery</a></li>
+          <li><a href="index.html#visit">Book a Table</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-trigger" id="openCartBtn">
+          <span>Order Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="menu-section" style="padding-top: 3.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <img src="assets/images/deflora-crest.svg" alt="De'Flora Café Logo" width="84" height="84" style="margin: 0 auto 0.85rem;" />
+          <span class="script-tagline">Good Food ✦ Great Vibes</span>
+          <h1 class="section-title">De’Flora Café — Complete Parchment Menu</h1>
+          <p class="section-subtitle">
+            All 12 menu categories with exact café pricing, Veg / Non-Veg pasta toggles, and extra cheese customization.
+          </p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="menu-top-bar">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input type="search" id="menuSearchInput" placeholder="Search any dish or beverage..." aria-label="Search menu" />
+            </div>
+
+            <div class="diet-filters">
+              <button type="button" class="diet-btn active" data-diet="all">All Items</button>
+              <button type="button" class="diet-btn" data-diet="veg">🟢 Pure Veg</button>
+              <button type="button" class="diet-btn" data-diet="nonveg">🔴 Non-Veg</button>
+            </div>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs"></div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom" style="border:none; padding-top:0;">
+      <span>© 2026 De’Flora Café (@de_flora_cafe) • Eat Good, Feel Good</span>
+      <a href="index.html" style="color: var(--gold-light); font-weight:600;">← Back to Café Home</a>
+    </div>
+  </footer>
+
+  <!-- Order Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="order-drawer" id="orderDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Café Order Bag</h3>
+      <button type="button" class="close-btn" id="closeCartBtn">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="bill-row"><span>Item Subtotal</span><span id="billSubtotal">₹0</span></div>
+      <div class="bill-row"><span>GST (5%)</span><span id="billGst">₹0</span></div>
+      <div class="bill-row total"><span>Estimated Total</span><span id="billTotal">₹0</span></div>
+      <div style="display: grid; grid-template-columns: 1fr 1.6fr; gap: 0.65rem; margin-top: 1rem;">
+        <button type="button" class="btn btn-outline" id="clearCartBtn" style="padding: 0.7rem 1rem;">Clear</button>
+        <button type="button" class="btn btn-gold" id="copyOrderBtn" style="padding: 0.7rem 1rem;">Copy Order Summary</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

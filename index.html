@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>De'Flora Café | Good Food ✦ Great Vibes</title>
+  <meta name="description" content="De'Flora Café (@de_flora_cafe) — Eat Good, Feel Good. Hand-made dough pizzas, burgers, sandwiches, pastas, cold brews, mojitos, and thick shakes." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/deflora-crest.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="De'Flora Café Home">
+        <img src="assets/images/deflora-crest.svg" alt="De'Flora Café Crest" class="brand-crest" />
+        <div class="brand-text-wrap">
+          <span class="brand-name">De’Flora</span>
+          <span class="brand-sub">— CAFÉ —</span>
+        </div>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="menu.html">Menu Card View</a></li>
+          <li><a href="#gallery">Vibes &amp; Gallery</a></li>
+          <li><a href="#visit">Book a Table</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open Order Bag">
+          <span>Order Bag</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <img src="assets/icons/botanical-flourish.svg" alt="" aria-hidden="true" class="hero-flourish-left" />
+      <img src="assets/icons/botanical-flourish.svg" alt="" aria-hidden="true" class="hero-flourish-right" />
+
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="hero-badge-pill">
+            <span>✦</span>
+            <span>@de_flora_cafe • Eat Good, Feel Good</span>
+          </div>
+          <h1 class="hero-title">
+            Crafted Cravings &amp; <span>Botanical Warmth</span> in Every Bite.
+          </h1>
+          <p class="script-tagline" style="margin-bottom: 0.95rem;">Good Food ✦ Great Vibes ♡</p>
+          <p class="hero-lead">
+            From special hand-made dough pizzas and sizzling café burgers to frothy cold brews, tangy kaccha aam coolers, and thick Oreo shakes — unwind in your favourite corner.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">Explore Interactive Menu</a>
+            <a href="#visit" class="btn btn-outline">Reserve a Cozy Corner</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>12 Categories</strong>
+              <span>45+ Freshly Made Items</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Starts at ₹29</strong>
+              <span>Pocket-Friendly Café Menu</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Hand-Made Dough</strong>
+              <span>Freshly Baked Signature Pizzas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <div class="hero-card-frame">
+            <img src="assets/images/deflora-crest.svg" alt="De'Flora Café Monogram" class="hero-crest-badge floating-crest" />
+            <div class="hero-photo-wrap">
+              <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=85" alt="Signature Burger and Café Comforts at De'Flora Café" />
+              <div class="hero-photo-overlay">
+                <span class="script-tagline" style="color: var(--gold-light); font-size: 1.55rem;">Eat Good, Feel Good</span>
+                <p style="font-size: 0.88rem; color: rgba(247,240,226,0.88);">
+                  Grilled Burgers • Masala Maggi • Cold Coffee • Hand-Made Pizza
+                </p>
+              </div>
+            </div>
+            <div class="hero-card-footer">
+              <a href="https://www.instagram.com/de_flora_cafe" target="_blank" rel="noopener noreferrer" class="insta-chip">
+                📸 Follow @de_flora_cafe
+              </a>
+              <span style="color: rgba(247,240,226,0.75);">Open Daily • 11 AM – 10:30 PM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rolling Marquee Ticker -->
+    <div class="vibe-ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item"><span class="ticker-star">✦</span> Good Food • Great Vibes</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Special Hand-Made Dough Pizza</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Classic Cold Coffee &amp; Thick Shakes</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Eat Good • Feel Good</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Veg &amp; Non-Veg Pastas</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Kaccha Aam Shikanji &amp; Mojitos</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Good Food • Great Vibes</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Special Hand-Made Dough Pizza</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Classic Cold Coffee &amp; Thick Shakes</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Eat Good • Feel Good</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Veg &amp; Non-Veg Pastas</span>
+        <span class="ticker-item"><span class="ticker-star">✦</span> Kaccha Aam Shikanji &amp; Mojitos</span>
+      </div>
+    </div>
+
+    <!-- Our Story Section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-collage reveal">
+          <div class="collage-img">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Warm botanical seating corner at De'Flora Café" loading="lazy" />
+          </div>
+          <div class="collage-img">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Freshly brewed coffee cup at De'Flora Café" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <span class="section-eyebrow">Our Café Philosophy</span>
+          <h2 class="section-title">A Warm Botanical Hangout Built for Unhurried Conversations.</h2>
+          <p style="margin-bottom: 1rem;">
+            At <strong>De’Flora Café</strong>, every detail — from our gold-rimmed espresso palette and woven rattan corners to our freshly stretched pizza dough — is crafted to make you feel right at home.
+          </p>
+          <p>
+            Whether you are dropping by after classes for ₹69 Masala Maggi and Cold Coffee or sharing a Farmhouse Pizza and Blue Lagoon Mojito with friends, our kitchen prepares every plate hot to order.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <h3>Freshly Prepared</h3>
+              <p>Hand-made pizza bases, crisp golden fries, and fresh-muddled mint coolers.</p>
+            </div>
+            <div class="pillar-card">
+              <h3>Honest Café Pricing</h3>
+              <p>Hot coffee starts at ₹29 and hearty burgers &amp; sandwiches start at ₹69.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Our Complete Menu</span>
+          <h2 class="section-title">Explore All 12 Café Categories</h2>
+          <p class="section-subtitle">
+            Search dishes, filter between Pure Veg and Non-Veg, customize Pasta or Burger Cheese add-ons, and build your order bag.
+          </p>
+        </div>
+
+        <div class="menu-controls reveal">
+          <div class="menu-top-bar">
+            <div class="search-box">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input type="search" id="menuSearchInput" placeholder="Search burgers, pasta, cold coffee, oreo shake..." aria-label="Search menu items" />
+            </div>
+
+            <div class="diet-filters" role="group" aria-label="Dietary preference filter">
+              <button type="button" class="diet-btn active" data-diet="all">All Items</button>
+              <button type="button" class="diet-btn" data-diet="veg">🟢 Pure Veg</button>
+              <button type="button" class="diet-btn" data-diet="nonveg">🔴 Non-Veg</button>
+            </div>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Menu categories">
+            <!-- Populated dynamically by js/app.js from MENU_CATEGORIES -->
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Populated dynamically by js/app.js from MENU_CATEGORIES -->
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <a href="menu.html" class="btn btn-outline">Open Printable Parchment Menu Page →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vibes & Gallery Section -->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">@de_flora_cafe Moments</span>
+          <h2 class="section-title">Good Food, Great Vibes &amp; Favourite Corners</h2>
+          <p class="section-subtitle">
+            Click any snapshot to inspect our crowd-favourite platters, chilled mocktails, and cozy café corners.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Table Reservation Section -->
+    <section class="visit-section" id="visit">
+      <div class="container visit-grid">
+        <div class="info-panel reveal">
+          <span class="script-tagline" style="color: var(--gold-light);">Visit De’Flora Café</span>
+          <h3>Your Table is Waiting</h3>
+          <p style="color: rgba(247,240,226,0.84); font-size: 0.95rem;">
+            Drop in for quick bites, evening coffee catch-ups, or small birthday celebrations. Follow our Instagram for daily specials and tagged stories.
+          </p>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-icon" aria-hidden="true">🕒</span>
+              <div>
+                <strong style="color: var(--gold-light); display:block;">Opening Hours</strong>
+                <span>Monday – Sunday: 11:00 AM – 10:30 PM</span>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">📸</span>
+              <div>
+                <strong style="color: var(--gold-light); display:block;">Instagram Community</strong>
+                <a href="https://www.instagram.com/de_flora_cafe" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">@de_flora_cafe</a>
+              </div>
+            </li>
+            <li>
+              <span class="info-icon" aria-hidden="true">✨</span>
+              <div>
+                <strong style="color: var(--gold-light); display:block;">House Specialties</strong>
+                <span>Hand-Made Dough Pizzas, KFC Chicken Burger, Mix Sauce Pasta &amp; Cold Coffee</span>
+              </div>
+            </li>
+          </ul>
+
+          <a href="https://www.instagram.com/de_flora_cafe" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="width: 100%;">
+            Message Us on Instagram
+          </a>
+        </div>
+
+        <div class="reservation-card reveal reveal-delay-1">
+          <h3>Reserve a Table</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">
+            Book your favourite corner ahead of time — zero waiting, instant confirmation.
+          </p>
+
+          <form id="bookingForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="guestName">Your Name *</label>
+                <input type="text" id="guestName" required placeholder="e.g., Ananya Sharma" />
+              </div>
+
+              <div class="form-group">
+                <label for="guestPhone">Phone / WhatsApp *</label>
+                <input type="tel" id="guestPhone" required placeholder="+91 98765 43210" />
+              </div>
+
+              <div class="form-group">
+                <label for="bookingDate">Date *</label>
+                <input type="date" id="bookingDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="bookingTime">Preferred Time *</label>
+                <select id="bookingTime" required>
+                  <option value="12:30 PM">12:30 PM (Lunch)</option>
+                  <option value="04:30 PM">04:30 PM (Evening Coffee)</option>
+                  <option value="06:30 PM" selected>06:30 PM (Sunset Vibes)</option>
+                  <option value="08:30 PM">08:30 PM (Dinner)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="guestCount">Guests *</label>
+                <select id="guestCount" required>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3–4 Guests">3–4 Guests</option>
+                  <option value="5–6 Guests">5–6 Guests</option>
+                  <option value="Group (7+)">Group (7+)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingOccasion">Occasion</label>
+                <select id="bookingOccasion">
+                  <option value="Casual Hangout">Casual Hangout</option>
+                  <option value="Coffee & Study">Coffee &amp; Study</option>
+                  <option value="Birthday Celebration">Birthday Celebration</option>
+                  <option value="Date Evening">Date Evening</option>
+                </select>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="bookingNotes">Special Requests (Optional)</label>
+                <textarea id="bookingNotes" rows="2" placeholder="Window corner seating, extra cheese, birthday note..."></textarea>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.25rem;">
+              Confirm Table Reservation
+            </button>
+          </form>
+
+          <div class="booking-confirmation" id="bookingConfirmation" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/deflora-crest.svg" alt="De'Flora Café Crest" width="46" height="46" />
+            <div>
+              <strong style="font-family: var(--font-display); font-size: 1.35rem; color: var(--gold-light); display:block;">De’Flora Café</strong>
+              <span style="font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase;">Eat Good • Feel Good</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; color: rgba(247,240,226,0.78); max-width: 340px;">
+            Good Food ✦ Great Vibes. Serving hand-made dough pizzas, burgers, pastas, cold brews, mojitos, and thick shakes.
+          </p>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-display); color: var(--gold-light); margin-bottom: 0.85rem;">Quick Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#menu">Interactive Menu</a></li>
+            <li><a href="menu.html">Full Menu Card Page</a></li>
+            <li><a href="#visit">Book a Table</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-family: var(--font-display); color: var(--gold-light); margin-bottom: 0.85rem;">Connect</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/de_flora_cafe" target="_blank" rel="noopener noreferrer">Instagram: @de_flora_cafe</a></li>
+            <li><span>Hours: 11:00 AM – 10:30 PM</span></li>
+            <li><span>Tagline: Eat Good, Feel Good</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 De’Flora Café (@de_flora_cafe). All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Out Order Bag Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="order-drawer" id="orderDrawer" aria-hidden="true" aria-label="Your Café Order Bag">
+    <div class="drawer-header">
+      <h3>Your Café Order Bag</h3>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="Close Order Bag">✕</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer"></div>
+
+    <div class="drawer-footer">
+      <div class="bill-row">
+        <span>Item Subtotal</span>
+        <span id="billSubtotal">₹0</span>
+      </div>
+      <div class="bill-row">
+        <span>GST (5%)</span>
+        <span id="billGst">₹0</span>
+      </div>
+      <div class="bill-row total">
+        <span>Estimated Total</span>
+        <span id="billTotal">₹0</span>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1.6fr; gap: 0.65rem; margin-top: 1rem;">
+        <button type="button" class="btn btn-outline" id="clearCartBtn" style="padding: 0.7rem 1rem;">Clear</button>
+        <button type="button" class="btn btn-gold" id="copyOrderBtn" style="padding: 0.7rem 1rem;">Copy Order Summary</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-meta">
+        <div>
+          <strong id="lightboxTitle" style="font-family: var(--font-display); color: var(--gold-light); display:block;"></strong>
+          <span id="lightboxDesc" style="font-size: 0.86rem; color: rgba(247,240,226,0.85);"></span>
+        </div>
+        <button type="button" class="btn btn-gold" id="closeLightboxBtn" style="padding: 0.55rem 1.1rem;">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Feedback Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Vanilla JavaScript Modules -->
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

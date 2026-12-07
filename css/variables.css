@@ -1,0 +1,59 @@
+/* ==========================================================================
+   De'Flora Café — Design Tokens & Theme Variables
+   Palette extracted directly from @de_flora_cafe menu & brand crest
+   ========================================================================== */
+
+:root {
+  /* Core Backgrounds */
+  --bg-parchment: #F7F0E2;
+  --bg-cream: #FDF9F1;
+  --bg-sand: #EFE3CE;
+  --bg-card: #FBF6EC;
+  --bg-espresso: #2C1810;
+  --bg-espresso-mid: #3E2215;
+  --bg-espresso-soft: #4D2C1D;
+
+  /* Brand & Metallic Accents */
+  --gold-primary: #C58B4E;
+  --gold-light: #E2B378;
+  --gold-dark: #8C5828;
+  --gold-shimmer: linear-gradient(135deg, #E2B378 0%, #C58B4E 50%, #9E6832 100%);
+  --espresso-grad: linear-gradient(135deg, #3E2215 0%, #24120B 100%);
+
+  /* Typography Colors */
+  --text-dark: #2C1810;
+  --text-body: #4A3224;
+  --text-muted: #785B49;
+  --text-light: #F7F0E2;
+  --text-gold: #C58B4E;
+
+  /* Dietary Badges */
+  --veg-green: #1E7E34;
+  --veg-bg: #E6F4EA;
+  --nonveg-red: #B8292F;
+  --nonveg-bg: #FCE8E6;
+
+  /* Borders & Shadows */
+  --border-gold: rgba(197, 139, 78, 0.35);
+  --border-espresso: rgba(62, 34, 21, 0.16);
+  --shadow-soft: 0 10px 30px rgba(44, 24, 16, 0.08);
+  --shadow-card: 0 14px 36px rgba(44, 24, 16, 0.12);
+  --shadow-elevated: 0 22px 48px rgba(28, 14, 8, 0.24);
+
+  /* Typography Families */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: 'Caveat', cursive;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.2s var(--ease-smooth);
+  --transition-base: 0.35s var(--ease-smooth);
+}

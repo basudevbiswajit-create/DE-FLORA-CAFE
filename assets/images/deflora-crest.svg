@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2B378"/>
+      <stop offset="50%" stop-color="#C58B4E"/>
+      <stop offset="100%" stop-color="#8C5828"/>
+    </linearGradient>
+    <radialGradient id="parchmentBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDF9F1"/>
+      <stop offset="100%" stop-color="#EFE3CE"/>
+    </radialGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#parchmentBg)" stroke="#3E2215" stroke-width="3"/>
+  <circle cx="60" cy="60" r="51" fill="none" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <!-- Serif D Monogram -->
+  <path d="M40 30 H62 C79 30 90 42 90 60 C90 78 79 90 62 90 H40 V85 H45 V35 H40 Z M53 36 V84 H61 C73 84 81 74 81 60 C81 46 73 36 61 36 Z" fill="#3E2215"/>
+  <!-- Botanical Stem & Leaves -->
+  <path d="M44 76 C33 65 30 50 37 36" fill="none" stroke="#8C5828" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M35 62 C25 60 22 52 29 48 C34 52 35 58 35 62 Z" fill="#C58B4E"/>
+  <path d="M34 48 C25 44 25 35 33 34 C36 39 35 44 34 48 Z" fill="#8C5828"/>
+  <path d="M38 38 C36 29 43 24 47 30 C45 35 41 37 38 38 Z" fill="#C58B4E"/>
+  <!-- Coffee Cup inside D -->
+  <path d="M55 62 H77 C77 73 71 79 66 79 C61 79 55 73 55 62 Z" fill="#3E2215"/>
+  <path d="M77 65 H81 C84 65 85 68 85 70 C85 72 83 74 80 74 H76" fill="none" stroke="#3E2215" stroke-width="2.2" stroke-linecap="round"/>
+  <ellipse cx="66" cy="62" rx="11" ry="2.2" fill="#C58B4E"/>
+  <!-- Steam Wisps -->
+  <path d="M62 56 C60 52 64 49 62 45" fill="none" stroke="#C58B4E" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M69 56 C67 52 71 49 69 45" fill="none" stroke="#C58B4E" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
